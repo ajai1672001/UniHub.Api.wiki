@@ -1,0 +1,1 @@
+2.Check the Wikis Option:Under Features.Scroll down to the Features section and look for the Wikis checkbox.Verification: If the checkbox is clickable, check it to enable the Wiki tab. If it is grayed out or shows a prompt to upgrade, you will need to mak
