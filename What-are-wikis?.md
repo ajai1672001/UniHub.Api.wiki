@@ -1,0 +1,1 @@
+It’s worth a reminder that if your repository is private, only people who have at least read access to your repository will have access to your wiki.
